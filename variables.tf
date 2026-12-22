@@ -77,6 +77,12 @@ variable "sa_name" {
   default     = "gke-sa"
 }
 
+variable "sa_disabled" {
+  description = "Whether to disable the service account attached to the GKE cluster nodes."
+  type        = bool
+  default     = false
+}
+
 variable "min_master_version" {
   description = "The \"minimum\" version number that should be used by the GKE cluster master (a.k.a control-plane). Note that, this is not the same as the \"current\" version number of the cluster master which maybe higher than the \"min_master_version\" specified here. To get the current version number of the cluster master, see the output of the module attribute \"current_master_version\". See https://cloud.google.com/kubernetes-engine/docs/release-notes-stable."
   type        = string
