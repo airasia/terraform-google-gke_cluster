@@ -85,8 +85,7 @@ resource "google_project_service" "compute_api" {
 
 module "gke_service_account" {
   source       = "airasia/service_account/google"
-  # Pin a release that supports "disabled" before publishing this GKE module change.
-  version      = "2.2.0"
+  version      = "2.3.1"
   name_suffix  = var.name_suffix
   name         = var.sa_name
   display_name = var.sa_name
